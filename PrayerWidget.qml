@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -527,7 +528,7 @@ PluginComponent {
             spacing: root.iconOnly ? 0 : Theme.spacingXS
             rightPadding: root.iconOnly ? 0 : Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: root.getPrayerIcon(root.currName)
                 size: Theme.iconSize - 6
                 color: Theme.surfaceText
@@ -571,7 +572,7 @@ PluginComponent {
         Column {
             spacing: 2
 
-            DankIcon {
+            DIcon {
                 name: root.getPrayerIcon(root.currName)
                 size: Theme.iconSize - 6
                 color: Theme.surfaceText
@@ -635,7 +636,7 @@ PluginComponent {
                         anchors.verticalCenter: parent.verticalCenter
                         color: refreshArea.containsMouse ? Qt.rgba(Theme.surfaceText.r, Theme.surfaceText.g, Theme.surfaceText.b, 0.12) : root.subtleBg
 
-                        DankIcon {
+                        DIcon {
                             name: "refresh"
                             size: Theme.iconSize - 4
                             color: Theme.surfaceVariantText
@@ -765,7 +766,7 @@ PluginComponent {
                                 anchors.left: parent.left
                                 anchors.verticalCenter: parent.verticalCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: modelData.icon
                                     size: Theme.iconSize
                                     color: isNext ? root.accentColor : (isCurr ? Theme.surfaceText : Theme.surfaceVariantText)
